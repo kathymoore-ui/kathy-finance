@@ -1,0 +1,66 @@
+# App Offboarding & Cancel Cleanup — Action Plan & Meeting Agenda
+
+**Owner:** Kathy Moore · **Contributors:** Juan Alvarado, Sharon, CS/PM/OTC · **Status:** Draft · 2026-07-28
+
+Source: [Slack thread](https://edlio.slack.com/archives/C0BDWFJC2PQ/p1785262140340929) · Data: "Cancelled APP" report (Google Sheet)
+
+## Context
+
+The CS/PM/OTC team is standing up a repeatable **app offboarding process** and simultaneously cleaning up a backlog of **app cancellations that are still showing as PUBLISHED** in HubSpot (and in some cases still live in the App/Play stores). This document captures the action plan and the agenda for the reconvene meeting.
+
+**Key facts from the channel:**
+- **98 cancelled apps still marked PUBLISHED** in HubSpot (app-status was added to the Cancelled APP report; many wrongly show PUBLISHED).
+- **70 of the 98 are July 2026 cancels** — the largest, most recent batch.
+- **11 records need research** — status uncertain / likely wrong in HubSpot.
+- **1 known case:** a Feb 2026 cancel is still active in the App store.
+- **Process gaps (Juan + Sharon):** individual-app clients believed correct; **Edlio-app** and **mass-comm-only** client processes not yet defined.
+- **Access prerequisites:** operators must be added to the 1Password **SIA Apple** and **SIA Google Accounts** vaults and the **tfa@schoolinfoapp.com** email group (2FA).
+- **Open question:** one dedicated CS offboarding owner vs. spread across many?
+- **Training gap:** the team needs training to start running offboarding against the large July CNR (cancellation/non-renewal) batch.
+
+## Action Plan
+
+### WS1 — Clean up the cancel backlog (priority: old cancels first, then July)
+- **1a.** Research the **11 unknowns**; correct HubSpot app-status where wrong. *(Kathy / CS — before removals)*
+- **1b.** Remove the **old cancels first** (~28 non-July of the 98, including the Feb 2026 App-store case): pull from App/Play stores and fix HubSpot status. *(Priority 1)*
+- **1c.** Remove the **70 July cancels** as a batch once the process and training are ready. *(Priority 2)*
+- **1d.** Root-cause **why cancels remained PUBLISHED** and decide on a HubSpot fix so it does not recur. *(PM + HubSpot config owner)*
+
+### WS2 — Finalize the offboarding process *(Juan + Sharon, this/next week)*
+- **2a.** Validate and document the individual-app process.
+- **2b.** Define the Edlio-app client process (currently undefined).
+- **2c.** Define the mass-comm-only client process (currently undefined).
+- Document all three under `service-hub/` following `PROCESS-TEMPLATE.md`.
+
+### WS3 — Access & security prerequisites *(Juan — blocks removal work)*
+- Add designated operator(s) to 1Password **SIA Apple** and **SIA Google Accounts** vaults.
+- Add them to the **tfa@schoolinfoapp.com** group (2FA).
+
+### WS4 — Staffing model (decision needed)
+- Decide: **one dedicated offboarding owner** vs. distributed across CS. Document the decision once made.
+
+### WS5 — Training & rollout
+- Build and deliver offboarding training so CS can run the process against the July CNRs.
+- Sequence: finalize process (WS2) → provision access (WS3) → train → CS executes the July batch.
+
+## Meeting Agenda (reconvene, ~45–60 min)
+
+- **Attendees:** Kathy Moore, Juan Alvarado, Sharon, CS/PM/OTC reps — _TBD_
+- **Date/Time:** _TBD_
+- **Goal:** align on cleanup sequencing, finalize the offboarding process, and unblock the July CNR batch.
+
+1. **Cancel backlog status** (10 min) — walk the report: 98 published-but-cancelled, 70 July, 11 to research, the Feb 2026 App-store case.
+2. **Data accuracy** (5 min) — is HubSpot app-status trustworthy? assign the 11-record research.
+3. **Cleanup sequencing** (5 min) — confirm old cancels first, then the 70 July; set owners + dates.
+4. **Process finalization** (15 min) — Juan/Sharon walk the three client types; close the two open gaps.
+5. **Access & 2FA provisioning** (5 min) — who needs the 1Password SIA vaults + tfa@ group; confirm before removals.
+6. **Staffing model** (5 min) — dedicated owner vs. distributed — decide.
+7. **Training & July rollout** (10 min) — what training is needed, who builds/delivers it, when CS starts.
+8. **Recurrence prevention** (5 min) — decide on any HubSpot workflow/property fix.
+9. **Action items & owners** (5 min) — recap decisions, owners, dates.
+
+## Next Steps
+
+- Assign owners and due dates for each workstream at the reconvene meeting.
+- Provision access (WS3) before any removal work begins.
+- Finalize and document the three client-type processes (WS2) before training.
