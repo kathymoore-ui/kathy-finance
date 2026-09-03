@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Edlio Sales Cheat Sheet — Product Announcements</title>
+<style>
+  :root { --ink:#1a2233; --muted:#5b6472; --line:#e2e6ee; --accent:#0b5cab; --bg:#f7f9fc; --ea:#b9770a; --ga:#1a7f4b; --int:#8a4bbd; }
+  * { box-sizing:border-box; }
+  body { font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif; color:var(--ink); margin:0; background:var(--bg); line-height:1.45; }
+  .wrap { max-width:960px; margin:0 auto; padding:32px 24px 64px; }
+  header h1 { font-size:26px; margin:0 0 4px; }
+  header .sub { color:var(--muted); font-size:14px; margin:0 0 6px; }
+  .meta { font-size:12px; color:var(--muted); border-top:1px solid var(--line); border-bottom:1px solid var(--line); padding:8px 0; margin:16px 0 24px; }
+  h2 { font-size:19px; margin:34px 0 4px; border-left:4px solid var(--accent); padding-left:10px; }
+  h2 .count { color:var(--muted); font-weight:400; font-size:13px; }
+  h3 { font-size:14px; text-transform:uppercase; letter-spacing:.04em; color:var(--muted); margin:20px 0 10px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:8px; padding:16px 18px; margin:0 0 14px; }
+  .card h4 { margin:0 0 8px; font-size:16px; }
+  .pill { display:inline-block; font-size:11px; font-weight:600; padding:2px 8px; border-radius:20px; margin-left:8px; vertical-align:middle; }
+  .ga { background:#e5f4ec; color:var(--ga); }
+  .ea { background:#fbf0dc; color:var(--ea); }
+  .int { background:#f0e7fa; color:var(--int); }
+  table.kv { width:100%; border-collapse:collapse; font-size:13.5px; }
+  table.kv td { vertical-align:top; padding:5px 0; border-bottom:1px solid var(--line); }
+  table.kv tr:last-child td { border-bottom:none; }
+  table.kv td.k { width:150px; color:var(--muted); font-weight:600; padding-right:12px; }
+  .quick { width:100%; border-collapse:collapse; font-size:13px; margin:6px 0 8px; }
+  .quick th, .quick td { text-align:left; padding:8px 10px; border-bottom:1px solid var(--line); vertical-align:top; }
+  .quick th { background:#eef2f8; font-size:11px; text-transform:uppercase; letter-spacing:.03em; color:var(--muted); }
+  .note { font-size:12.5px; color:var(--muted); background:#fff; border:1px dashed var(--line); border-radius:8px; padding:12px 14px; margin:8px 0 0; }
+  footer { margin-top:40px; font-size:12px; color:var(--muted); border-top:1px solid var(--line); padding-top:14px; }
+  @media print { body{background:#fff;} .card,.note{break-inside:avoid;} .wrap{max-width:none;padding:0;} }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>Sales Cheat Sheet — Product Announcements</h1>
+  <p class="sub">Quick-reference talk tracks for the sales team, grouped by product &rarr; workflow &rarr; feature.</p>
+</header>
+<div class="meta">
+  <strong>Source:</strong> #product-announcements (Slack) &nbsp;|&nbsp;
+  <strong>Window:</strong> trailing 180 days &nbsp;|&nbsp;
+  <strong>Prepared:</strong> 2026-09-03 &nbsp;|&nbsp;
+  <strong>Status key:</strong>
+  <span class="pill ga">GA / Live</span>
+  <span class="pill ea">Early Access</span>
+  <span class="pill int">Internal only</span>
+</div>
+
+<h3>At-a-glance</h3>
+<table class="quick">
+  <tr><th>Product</th><th>Feature</th><th>One-liner</th><th>Status</th></tr>
+  <tr><td>CMS</td><td>Hide Super Admins from Website Admins</td><td>Cleaner user management &mdash; hide Edlio/super-admin accounts from site admins who don't need them.</td><td>GA</td></tr>
+  <tr><td>CMS</td><td>PDF Remediation</td><td>Guided wizard that fixes PDF accessibility issues and produces a WCAG compliance report.</td><td>Early Access (internal demo)</td></tr>
+  <tr><td>CMS</td><td>Top Column Zone for Multi-Column Layouts</td><td>New single-column zone above split columns for intros/banners &mdash; no restructuring.</td><td>GA</td></tr>
+  <tr><td>App</td><td>Hall Pass Reason Enhancements</td><td>Locked expiry times + a default reason for tighter control over hall pass issuance.</td><td>GA</td></tr>
+</table>
+
+<h2>CMS &mdash; Website &amp; Content Management <span class="count">3 announcements</span></h2>
+
+<h3>Workflow: Admin Security &amp; User Management</h3>
+<div class="card">
+  <h4>Hide Super Admins from Website Admins <span class="pill ga">GA / Live</span></h4>
+  <table class="kv">
+    <tr><td class="k">What it is</td><td>A new "Edlio Only" setting (Settings &gt; Security) that hides super-administrator accounts from website administrators in user management.</td></tr>
+    <tr><td class="k">Sales talk track</td><td>"Reduce admin confusion. Site admins now see only the accounts they actually manage &mdash; super-admin accounts are hidden, without removing any super-admin functionality. Controllable in bulk across every site via a site property."</td></tr>
+    <tr><td class="k">Who cares</td><td>Districts with large or tiered admin teams; anyone whose site admins get confused by accounts they don't manage.</td></tr>
+    <tr><td class="k">Proof point</td><td>Built for LAUSD, whose website admins were confused by super-admin accounts. Now available to any site with the same issue.</td></tr>
+    <tr><td class="k">Good to know</td><td>Edlio admins and super admins still see super admins regardless of the setting. When disabled, behavior is unchanged. Standard and minimal-access users are unaffected.</td></tr>
+  </table>
+</div>
+
+<h3>Workflow: Accessibility &amp; Compliance</h3>
+<div class="card">
+  <h4>PDF Remediation <span class="pill ea">Early Access</span> <span class="pill int">Internal only</span></h4>
+  <table class="kv">
+    <tr><td class="k">What it is</td><td>A guided wizard that analyzes PDFs for accessibility issues, walks users through fixing them, and produces a WCAG compliance report. Reached from the CMS homepage feature tile and the hamburger menu.</td></tr>
+    <tr><td class="k">How it works</td><td><strong>1. Upload</strong> &mdash; one at a time or a ZIP for bulk. <strong>2. Review</strong> &mdash; AI auto-tags structure (images, links, headings, text, tables, formulas, diagrams, reading order); user confirms/corrects. <strong>3. Remediate</strong> &mdash; download the fixed PDF plus a report, checked against WCAG 2.2 and PDF/UA with pass/fail/advisory per criterion.</td></tr>
+    <tr><td class="k">Sales talk track</td><td>"AI-assisted PDF accessibility &mdash; upload, review the auto-tagging, and get a remediated PDF with a WCAG 2.2 / PDF/UA compliance report. Turns a manual accessibility chore into a guided workflow."</td></tr>
+    <tr><td class="k">Who cares</td><td>Districts under ADA / Section 508 / WCAG pressure with large PDF libraries (policies, board docs, newsletters).</td></tr>
+    <tr><td class="k">SELLING STATUS</td><td><strong>Do not sell as GA yet.</strong> Early Access, live on internal SE and CS demo sites only. Use it to get fluent with the flow and to demo; flag issues via the in-tool feedback button before wider rollout.</td></tr>
+  </table>
+</div>
+
+<h3>Workflow: Page Building &amp; Layouts</h3>
+<div class="card">
+  <h4>New Top Column Zone for Multi-Column Page Layouts <span class="pill ga">GA / Live</span></h4>
+  <table class="kv">
+    <tr><td class="k">What it is</td><td>A new full-width, one-column zone added below the page title and above the split columns on multi-column layouts (25/75, 75/25, 50/50, 33/33/33).</td></tr>
+    <tr><td class="k">Sales talk track</td><td>"Add an intro paragraph, banner, or announcement above your columns without rebuilding the page. It supports the same page blocks as any other column and shows up automatically on existing pages &mdash; no migration."</td></tr>
+    <tr><td class="k">Who cares</td><td>Content editors who want a lead-in or banner above multi-column sections; anyone who found multi-column layouts too rigid.</td></tr>
+    <tr><td class="k">Proof point</td><td>Requested by LAUSD to add single-column content above multi-column sections without restructuring.</td></tr>
+    <tr><td class="k">Good to know</td><td>Auto-available on all existing pages using those layouts (like the prior layout consolidation) &mdash; no migration needed.</td></tr>
+  </table>
+</div>
+
+<h2>App &mdash; Mobile &amp; Hall Pass <span class="count">1 announcement</span></h2>
+
+<h3>Workflow: Hall Pass Management</h3>
+<div class="card">
+  <h4>Hall Pass Reason Enhancements: Locked Expiry Time &amp; Default Reason <span class="pill ga">GA / Live</span></h4>
+  <table class="kv">
+    <tr><td class="k">What it is</td><td>Hall pass reasons now support a default reason and locked expiry times, giving schools tighter control over how passes are issued.</td></tr>
+    <tr><td class="k">Key features</td><td><strong>Default reason</strong> &mdash; one reason pre-selects everywhere a pass is created (Dashboard and mobile app), shown with a "Default" badge; setting a new one overrides the old. <strong>Locked expiry</strong> &mdash; forces a set expiry whenever that reason is selected, no override. <strong>"Other" is no longer hardcoded</strong> &mdash; it's added as a standard reason at provisioning, so schools can edit or remove it like any other.</td></tr>
+    <tr><td class="k">Sales talk track</td><td>"Give staff guardrails on hall passes: default the most-common reason to speed issuance, lock expiry times so passes can't run long, and keep the whole reason list fully customizable &mdash; including 'Other'."</td></tr>
+    <tr><td class="k">Who cares</td><td>Schools wanting consistent hall pass policy and less staff friction; deployments where pass duration or reason consistency is a concern.</td></tr>
+  </table>
+</div>
+
+<h2>Sourcing note</h2>
+<p class="note">This cheat sheet is compiled from the product announcements available in the #product-announcements channel context at time of preparation (4 announcements). It was not generated from a full programmatic 180-day Slack history export. If additional announcements were posted in the trailing-180-day window beyond those captured here, they are not reflected. Verify Early Access / GA status with Product before promising availability to a prospect.</p>
+
+<footer>
+  Prepared for the Edlio sales team &middot; 2026-09-03 &middot; Grouped by product &rarr; workflow &rarr; feature.
+</footer>
+</div>
+</body>
+</html>
